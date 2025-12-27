@@ -1,0 +1,24 @@
+# Core Dependencies
+python-dotenv>=1.0.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+langchain-experimental>=0.0.50
+langgraph>=0.0.20
+langgraph-checkpoint>=0.0.5
+
+# Web Browser Automation
+playwright>=1.40.0
+
+# Web UI
+gradio>=4.0.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Data Validation
+pydantic>=2.0.0
+
+# Type Extensions
+typing-extensions>=4.8.0
+
